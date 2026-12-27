@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    html, body, canvas { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; display: block; background: #000; }
+  </style>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <script type="module">
+    import { SHADER_WORLDS } from "./shader_worlds.js";
+
+    const params = new URLSearchParams(location.search);
+    const world = params.get("world") || "nocturnal_rain_street";
+    const bass = parseFloat(params.get("bass") || "0.45");
+    const mode = parseFloat(params.get("mode") || "0.0");
+    window.DUR = Math.max(2.0, Math.min(8.0, parseFloat(params.get("dur") || "4.0")));
+
+    const canvas = document.getElementById("gl");
+    canvas.width = window.innerWidth || 1280;
+    canvas.height = window.innerHeight || 720;
+
+    const gl = canvas.getContext("webgl2", { antialias: false, preserveDrawingBuffer: true });
+    if (!gl) throw new Error("WebGL2 context unavailable");
+
+    const vsSrc = `#version 300 es
+      in vec2 aPos;
+      void main() { gl_Position = vec4(aPos, 0.0, 1.0); }
+    `;
+    const body = SHADER_WORLDS[world] || SHADER_WORLDS.nocturnal_rain_street;
+    const fsSrc = `#version 300 es
+      precision highp float;
+      precision highp int;
+      uniform vec3 iResolution;
+      uniform float iTime;
+      uniform float iTimeDelta;
+      uniform float iFrameRate;
+      uniform int iFrame;
+      uniform vec4 iMouse;
+      uniform vec4 iDate;
+      uniform float iChannelTime[4];
+      uniform vec3 iChannelResolution[4];
+      uniform sampler2D iChannel0;
+      uniform sampler2D iChannel1;
+      uniform sampler2D iChannel2;
+      uniform sampler2D iChannel3;
+      out vec4 fragOut;
+      ${body}
+      void main() { mainImage(fragOut, gl_FragCoord.xy); fragOut.a = 1.0; }
+    `;
+
+    function compile(type, src) {
+      const s = gl.createShader(type);
+      gl.shaderSource(s, src);
+      gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) {
+        throw new Error(gl.getShaderInfoLog(s) || "Shader compile error");
+      }
+      return s;
+    }
+
+    const prog = gl.createProgram();
+    gl.attachShader(prog, compile(gl.VERTEX_SHADER, vsSrc));
+    gl.attachShader(prog, compile(gl.FRAGMENT_SHADER, fsSrc));
+    gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) {
+      throw new Error(gl.getProgramInfoLog(prog) || "Program link error");
+    }
+
+    const buf = gl.createBuffer();
+    gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, "aPos");
+    gl.enableVertexAttribArray(loc);
+    gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+
+    const uRes = gl.getUniformLocation(prog, "iResolution");
+    const uTime = gl.getUniformLocation(prog, "iTime");
+    const uFrame = gl.getUniformLocation(prog, "iFrame");
+    const uMouse = gl.getUniformLocation(prog, "iMouse");
+
+    window.render = function (t) {
+      gl.useProgram(prog);
+      gl.viewport(0, 0, canvas.width, canvas.height);
+      gl.uniform3f(uRes, canvas.width, canvas.height, 1.0);
+      gl.uniform1f(uTime, t);
+      gl.uniform1i(uFrame, Math.floor(t * 24));
+      gl.uniform4f(uMouse, bass, 0.0, mode, 0.0);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      gl.finish();
+    };
+
+    window.render(0.0);
+    window.READY = true;
+  </script>
+</body>
+</html>

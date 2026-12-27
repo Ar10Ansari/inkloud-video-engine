@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MVE V2 — Deterministic Cinema Stage</title>
+  <style>
+    @font-face { font-family: "EB Garamond"; src: url("./fonts/EBGaramond.ttf") format("truetype"); font-weight: 400 700; font-display: block; }
+    @font-face { font-family: "Poppins"; src: url("./fonts/Poppins-ExtraBold.ttf") format("truetype"); font-weight: 800; font-display: block; }
+    @font-face { font-family: "Space Mono"; src: url("./fonts/SpaceMono-Bold.ttf") format("truetype"); font-weight: 700; font-display: block; }
+    @font-face { font-family: "Instrument Serif"; src: url("./fonts/InstrumentSerif-Regular.ttf") format("truetype"); font-weight: 400 700; font-style: normal; font-display: block; }
+    @font-face { font-family: "Instrument Serif Italic"; src: url("./fonts/InstrumentSerif-Italic.ttf") format("truetype"); font-weight: 400 700; font-style: normal; font-display: block; }
+    @font-face { font-family: "Instrument Sans"; src: url("./fonts/InstrumentSans-Regular.ttf") format("truetype"); font-weight: 400 600; font-display: block; }
+    @font-face { font-family: "Instrument Sans"; src: url("./fonts/InstrumentSans-Bold.ttf") format("truetype"); font-weight: 700 800; font-display: block; }
+    @font-face { font-family: "IBM Plex Mono"; src: url("./fonts/IBMPlexMono-Regular.ttf") format("truetype"); font-weight: 400 700; font-display: block; }
+    @font-face { font-family: "IBM Plex Serif"; src: url("./fonts/IBMPlexSerif-Regular.ttf") format("truetype"); font-weight: 400 700; font-display: block; }
+    @font-face { font-family: "Big Shoulders"; src: url("./fonts/BigShoulders-Bold.ttf") format("truetype"); font-weight: 700 900; font-display: block; }
+    @font-face { font-family: "Outfit"; src: url("./fonts/Outfit-Bold.ttf") format("truetype"); font-weight: 700 800; font-display: block; }
+    @font-face { font-family: "JetBrains Mono"; src: url("./fonts/JetBrainsMono-Bold.ttf") format("truetype"); font-weight: 700; font-display: block; }
+    @font-face { font-family: "Bricolage Grotesque"; src: url("./fonts/BricolageGrotesque-Bold.ttf") format("truetype"); font-weight: 700 800; font-display: block; }
+    @font-face { font-family: "Work Sans"; src: url("./fonts/WorkSans-Bold.ttf") format("truetype"); font-weight: 600 800; font-display: block; }
+    @font-face { font-family: "DM Mono"; src: url("./fonts/DMMono-Regular.ttf") format("truetype"); font-weight: 400 700; font-display: block; }
+    @font-face { font-family: "Lora Italic"; src: url("./fonts/Lora-Italic.ttf") format("truetype"); font-weight: 400 700; font-style: normal; font-display: block; }
+    @font-face { font-family: "Nothing You Could Do"; src: url("./fonts/NothingYouCouldDo-Regular.ttf") format("truetype"); font-weight: 400; font-display: block; }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body, #v2-canvas {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      display: block;
+      background: #080c12;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="v2-canvas"></canvas>
+  <script type="module">
+    import { createV2Stage } from "./v2_stage.js";
+
+    const canvas = document.getElementById("v2-canvas");
+    canvas.width = window.innerWidth || 1920;
+    canvas.height = window.innerHeight || 1080;
+
+    const resp = await fetch("./timeline.json");
+    const TL = await resp.json();
+    window.DUR = TL.duration || 30.0;
+
+    const stage = createV2Stage(canvas, TL);
+    let lastBox = null;
+
+    window.render = async function (t) {
+      lastBox = await stage.render(t);
+    };
+
+    window.TEXTS = function (t) {
+      // Deterministic synchronous fallback bbox based on active phrase
+      for (const p of TL.phrases || []) {
+        if (t >= p.start && t <= p.end) {
+          if (lastBox && lastBox.id === `p${String(p.index).padStart(2, "0")}`) return [lastBox];
+          return [{
+            id: `p${String(p.index).padStart(2, "0")}`,
+            text: p.text,
+            x0: Math.round(canvas.width * 0.1),
+            y0: Math.round(canvas.height * 0.42),
+            x1: Math.round(canvas.width * 0.9),
+            y1: Math.round(canvas.height * 0.58),
+            pass: true,
+          }];
+        }
+      }
+      return [];
+    };
+
+    await document.fonts.ready;
+    await window.render(0.0);
+    window.READY = true;
+  </script>
+</body>
+</html>

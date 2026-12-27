@@ -37,6 +37,12 @@ Benjamin Wrensch's polynomial fit of it (both stated there to be MIT).
 
 ## Not included; you install or download these yourself
 
+- For `skills/block-world-lyrics`: `countries-110m.json` from
+  [world-atlas](https://github.com/topojson/world-atlas) (ISC; Natural Earth data
+  is public domain) and the font rasterised by `prep.py` (by default Georgia
+  Bold, under Microsoft's font terms). The generated files are not shipped.
+- For `tools/blender`: Blender and the Blender MCP add-on and server, each under
+  its own licence.
 - [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar): the renderer calls
   its `core/render` scripts. Its own LICENSE applies: code under MIT, docs under
   CC BY-NC 4.0, and other terms for fonts and other third-party material.

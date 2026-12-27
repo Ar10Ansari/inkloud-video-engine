@@ -18,3 +18,4 @@ mve_v2_cache/
 *.mp3
 *.mp4
 *.wav
+!samples/*.mp4

@@ -12,6 +12,22 @@ The pipeline:
    built-in WebGL shaders) and scores each candidate;
 4. renders the lyrics over them and muxes the audio with FFmpeg.
 
+## My reels
+
+Short animated films I made, drawn in code and posted as [**@inkloudfilms** on Instagram](https://www.instagram.com/inkloudfilms/). They show the kind of video I make; they were **not** produced by the `mve-v2` pipeline in this repository.
+
+Click a cover for the silent copy, or watch the posted version on Instagram.
+
+<table><tr>
+<td align="center" valign="top" width="20%"><a href="samples/loser-cartoon.mp4"><img src="samples/loser-cartoon.jpg" alt="Loser" width="160"></a><br><b>Loser</b><br><sub>“Loser” by Tame Impala</sub><br><a href="https://www.instagram.com/inkloudfilms/reel/DhVcgD0p283/">Watch on Instagram</a></td>
+<td align="center" valign="top" width="20%"><a href="samples/making-of.mp4"><img src="samples/making-of.jpg" alt="I type, he suffers" width="160"></a><br><b>I type, he suffers</b><br><sub>making-of clip</sub><br><a href="https://www.instagram.com/inkloudfilms/reel/DhVhpkeph4r/">Watch on Instagram</a></td>
+<td align="center" valign="top" width="20%"><a href="samples/rade-rapate.mp4"><img src="samples/rade-rapate.jpg" alt="Kaaju Bhai" width="160"></a><br><b>Kaaju Bhai</b><br><sub>“Rade Rapate” by Yung DSA</sub><br><a href="https://www.instagram.com/inkloudfilms/reel/DhVx2p0pYBi/">Watch on Instagram</a></td>
+<td align="center" valign="top" width="20%"><a href="samples/all-eyes.mp4"><img src="samples/all-eyes.jpg" alt="All Eyes" width="160"></a><br><b>All Eyes</b><br><sub>“All Eyez on Me” by 2Pac feat. Big Syke</sub><br><a href="https://www.instagram.com/inkloudfilms/reel/DhaImghJX2h/">Watch on Instagram</a></td>
+<td align="center" valign="top" width="20%"><a href="samples/pal-pal.mp4"><img src="samples/pal-pal.jpg" alt="Pal Pal" width="160"></a><br><b>Pal Pal</b><br><sub>“Pal Pal” by Afusic &amp; AliSoomroMusic</sub><br>Not posted yet</td>
+</tr></table>
+
+The files in `samples/` are not covered by the MIT license. Songs and lyrics belong to their owners, and the audio has been removed.
+
 ## Status
 
 Tested only on Windows 11 with Python 3.11, Node 24 and FFmpeg 9.1.

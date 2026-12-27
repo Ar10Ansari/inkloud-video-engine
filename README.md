@@ -1,6 +1,6 @@
-# mve-v2
+# Inkloud Video Engine
 
-Turns a song and its lyrics into a lyric music video (16:9 or 9:16).
+Turns a song and its lyrics into a lyric music video (16:9 or 9:16). The Python package and command are named `mve-v2`.
 
 The pipeline:
 

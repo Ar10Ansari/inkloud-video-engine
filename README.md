@@ -46,10 +46,11 @@ Not finished:
 
 ## Requirements
 
-- Python 3.11+ with `numpy` and Pillow
+- Python 3.11+ with `numpy`, Pillow and `scipy`
 - FFmpeg (`ffmpeg` and `ffprobe` on `PATH`)
 - For word timing and beats: `torch`, `torchaudio`, `demucs`, `librosa`,
-  `soundfile`, `scipy` (and `numba`). They can live in a separate environment.
+  `soundfile` (and `numba`). They can live in a separate environment, which then
+  needs `numpy`, `scipy` and Pillow too.
 - Blender for Block world and Paper theatre
 - Git Bash (or another POSIX shell) for the Block world shell scripts
 
@@ -70,6 +71,7 @@ Then set what differs from the defaults (see `.env.example`):
 | --- | --- | --- |
 | `INKLOUD_AUDIO_PYTHON` | Python with the audio packages | `python` |
 | `BLENDER_EXE` | Blender | `blender` on `PATH` |
+| `PYTHON` | Python the Block world shell scripts use (`numpy`, Pillow, `scipy`) | `python` |
 | `INKLOUD_ROOT` | folder that holds `projects/` | the repository root |
 | `INKLOUD_BRAIN` | memory folder | `inkloud/brain` |
 | `INKLOUD_HANDLE` | name drawn on the phone preview | `yourpage` |

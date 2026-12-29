@@ -1,4 +1,4 @@
-"""Shows and plays what the beat sync heard. No video. Run with py -3.14.
+"""Shows and plays what the beat sync heard. No video. Needs numpy, scipy, Pillow and ffmpeg.
 sync_view.py                  the reel: audio/reel.json + plan.json + reel.wav -> out/sync.png and out/sync-clicks.wav
 sync_view.py <sync.json> <song> <out name>   a whole song, straight from sync.py
 Clicks: high = bar start, low = other beats, bells = story moments (add the word bells), soft ticks = thirds of a beat (add thirds)."""
@@ -21,7 +21,10 @@ if "bells" in sys.argv:   # off by default: some moments sit between beats on pu
     for t, name in big:
         if name not in tied: click(t, 2640, .4, .25, sr); click(t, 3960, .2, .2, sr)
 wavfile.write(out + "-clicks.wav", sr, (np.clip(o, -.98, .98) * 32767).astype(np.int16))
-rows = 4 if dur < 70 else 6; W, H, P = 1800, 190, 60; im = Image.new("RGB", (W, rows * H + 70), "#14131c"); d = ImageDraw.Draw(im); F = lambda s: ImageFont.truetype("arial.ttf", s); span = dur / rows; mono = abs(y).max(1); L = (J.get("curves") or {}).get("loud") or []
+def F(s):      # Arial where there is one, else the font built into Pillow
+    try: return ImageFont.truetype("arial.ttf", s)
+    except OSError: return ImageFont.load_default(s)
+rows = 4 if dur < 70 else 6; W, H, P = 1800, 190, 60; im = Image.new("RGB", (W, rows * H + 70), "#14131c"); d = ImageDraw.Draw(im); span = dur / rows; mono = abs(y).max(1); L = (J.get("curves") or {}).get("loud") or []
 d.text((P, 14), f"{J['bpm']} beats a minute, {J['meter']} to a bar", font=F(24), fill="#f2ead8"); d.text((P + 420, 18), "tall line = bar start    short line = beat    dot = strong hit    band = energy    flag = story moment" if plan else "tall line = bar start    short line = beat    dot = strong hit    band = energy    flag = new section", font=F(18), fill="#9a94ad")
 for r in range(rows):
     t0 = r * span; X = lambda t: P + (t - t0) / span * (W - 2 * P); top = 70 + r * H; mid = top + 100; hits = lambda t: t0 <= t < t0 + span

@@ -9,10 +9,10 @@ if not T: sys.exit('STOP: audio/lyrics.txt is empty')
 junk=[l for l in T.split('\n') if re.search(r'you might also like|^\d*embed$|contributors|^\[|https?:|get tickets',l.strip(),re.I)]
 if junk: sys.exit('STOP: these lines are not sung, take them out of audio/lyrics.txt: '+' | '.join(junk[:6]))
 S='sep/htdemucs/song/'; lost=[]
-def go(name,*a,must=True,exe=sys.executable,without=''):
+def go(name,*a,must=True,without=''):
     """runs one step. A step the reel can live without may fail; it says so and the rest goes on"""
     print(f'... {name}',flush=True)
-    try: r=sp.run([exe,*a],capture_output=True,text=True,encoding='utf8',errors='replace',timeout=1800); bad=((r.stdout+r.stderr).strip()[-1500:] or f'it stopped with code {r.returncode} and no message') if r.returncode else ''; out=r.stdout.strip()
+    try: r=sp.run([sys.executable,*a],capture_output=True,text=True,encoding='utf8',errors='replace',timeout=1800); bad=((r.stdout+r.stderr).strip()[-1500:] or f'it stopped with code {r.returncode} and no message') if r.returncode else ''; out=r.stdout.strip()
     except (OSError,sp.TimeoutExpired) as e: bad,out=str(e),''
     if not bad: return out
     if must: sys.exit(f'STOP: {name} failed\n{bad}')
@@ -33,6 +33,6 @@ flat=[w for w,r in zip(W,room) if (w['e']-w['s']<.04 if len(w['w'])>1 else r<.05
 print(f"{len(W)} words timed, {W[0]['s']} to {W[-1]['e']} s. Weak: {name(low,15) or 'none'}")
 if len(low)>.4*len(W): print('CAREFUL: many weak words. The lyrics may not match this recording, or the voice is heavily processed. Check by ear before going on.')
 if flat: print('Squeezed to almost nothing (often a word that is not sung): '+name(flat,10))
-os.makedirs('../out',exist_ok=True); go('click track','-3.14',tool('sync_view.py'),'sync.json','song.wav','../out/song',must=False,exe='py',without='Nobody can check the beats by ear until it works.')
+os.makedirs('../out',exist_ok=True); go('click track',tool('sync_view.py'),'sync.json','song.wav','../out/song',must=False,without='Nobody can check the beats by ear until it works.')
 if 'click track' not in lost: print('click track: out/song-clicks.wav')
 print('listening is done'+(f". Missing: {', '.join(lost)}" if lost else ''))

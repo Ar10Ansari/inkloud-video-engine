@@ -6,10 +6,10 @@ readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
-dependencies = ["numpy", "pillow"]
+dependencies = ["numpy", "pillow", "scipy"]
 
 [project.optional-dependencies]
-audio = ["demucs", "librosa", "numba", "scipy", "soundfile", "torch", "torchaudio"]
+audio = ["demucs", "librosa", "numba", "soundfile", "torch", "torchaudio"]
 
 # The engine is a folder of scripts run from the repository; installing only brings in the dependencies.
 [tool.setuptools]

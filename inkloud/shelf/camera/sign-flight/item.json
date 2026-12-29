@@ -1,0 +1,15 @@
+{
+ "name": "sign-flight",
+ "type": "camera",
+ "look": "blender",
+ "what": "One fast flight past walls while each lyric sign flies ahead of the lens and stays readable; the camera shoots through it on its last word",
+ "use": "f=SignFlight([(first word start, last word start, last word end),...]); each frame p,look,roll,lens,speed=f.pose(t); put sign k at y=f.sign(k,t), show it from f.signs[k]['in'] to ['out']. Flight along +y, metres",
+ "limits": "Lines under half a second apart leave no room for swerves. It knows nothing of walls: keep about 4 m free on each side of x=0. The speed shot reaches 120 m/s, so it needs motion blur",
+ "proof": "Run alone it prints speeds and distances. With the reel's own card times it gives the reel's camera way and sign places in all 1037 frames, largest difference 0.0 m",
+ "origin": "",
+ "files": [
+  "sign_flight.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

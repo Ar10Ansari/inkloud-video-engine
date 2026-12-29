@@ -1,0 +1,126 @@
+{
+ "block-world": {
+  "name": "Block world",
+  "family": "blender",
+  "guide": "inkloud/looks/block-world/GUIDE.md",
+  "what": "Minecraft-style 3D world; lyrics are objects built from pixels; one flying camera. Blender EEVEE.",
+  "formats": [
+   "9x16",
+   "4x5"
+  ],
+  "moods": [
+   "epic",
+   "sad",
+   "nostalgic",
+   "love",
+   "night",
+   "aggressive",
+   "rap",
+   "dreamy",
+   "space",
+   "playful",
+   "fast"
+  ],
+  "proven": true,
+  "copy": {
+   "scripts": "scripts",
+   "data": "data"
+  }
+ },
+ "paper-theatre": {
+  "name": "Paper theatre",
+  "family": "blender",
+  "guide": "inkloud/looks/paper-theatre/GUIDE.md",
+  "what": "Dark 3D pop-up book; scenes fold up out of the pages; lyrics stand as paper letters. Blender Cycles, slow to render.",
+  "formats": [
+   "4x5"
+  ],
+  "moods": [
+   "myth",
+   "dramatic",
+   "love",
+   "tragic",
+   "dark",
+   "theatrical",
+   "elegant",
+   "betrayal",
+   "story"
+  ],
+  "proven": true,
+  "copy": {
+   "scripts": "scripts",
+   "sheets": "work/sheets"
+  }
+ },
+ "crayon-rain": {
+  "name": "Crayon rain",
+  "family": "canvas",
+  "guide": "inkloud/looks/crayon-rain/GUIDE.md",
+  "what": "Quiet crayon-drawn rain, Hindi lyrics. Needs pictures and clips the user makes in Google Flow.",
+  "formats": [
+   "16x9"
+  ],
+  "moods": [
+   "sad",
+   "lonely",
+   "rain",
+   "soft",
+   "heartbreak",
+   "slow",
+   "hindi"
+  ],
+  "proven": true,
+  "copy": {
+   "scripts": "scripts"
+  }
+ },
+ "red-silhouette": {
+  "name": "Red silhouette",
+  "family": "canvas",
+  "guide": "inkloud/looks/red-silhouette/GUIDE.md",
+  "what": "Still red figures on dark film, hard cuts on the beat, one small line of words.",
+  "formats": [
+   "16x9"
+  ],
+  "moods": [
+   "melancholy",
+   "minimal",
+   "acoustic",
+   "lonely",
+   "slow",
+   "indie"
+  ],
+  "proven": true,
+  "copy": {
+   "scripts": "scripts"
+  },
+  "fps": 24
+ },
+ "lemo": {
+  "name": "Lemo-Opuscar (99 styles)",
+  "family": "canvas",
+  "guide": "inkloud/looks/lemo/GUIDE.md",
+  "what": "Drawn in code in the browser: cartoon, anime, pixel game, scratchboard, silent film and many more. Renders in minutes.",
+  "formats": [
+   "9x16",
+   "4x5",
+   "16x9"
+  ],
+  "moods": [
+   "funny",
+   "cartoon",
+   "anime",
+   "retro",
+   "game",
+   "rap",
+   "comic",
+   "vintage",
+   "swagger",
+   "story",
+   "playful",
+   "love"
+  ],
+  "proven": true,
+  "copy": {}
+ }
+}

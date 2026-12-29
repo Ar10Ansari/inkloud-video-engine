@@ -1,0 +1,463 @@
+[
+ {
+  "id": "L001",
+  "look": "all",
+  "part": "listen",
+  "rule": "Check pasted lyrics against the recording and remove website text before timing words.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L002",
+  "look": "all",
+  "part": "listen",
+  "rule": "Send the user a click track or draft and let them confirm the timing by ear before the long render.",
+  "by": "user",
+  "held": 1
+ },
+ {
+  "id": "L003",
+  "look": "all",
+  "part": "listen",
+  "rule": "Compare word times with the same words moved 0.35 s; the moved ones must look clearly worse, or the check proves nothing.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L004",
+  "look": "all",
+  "part": "listen",
+  "rule": "On a heavily processed voice trust the middle of several pitch and speed variants, not one alignment score.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L005",
+  "look": "all",
+  "part": "listen",
+  "rule": "Suspect a beat finder that ran 1.5 times too fast on songs counted in threes; bar starts should fall on the words the singer leans on.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L006",
+  "look": "all",
+  "part": "listen",
+  "rule": "Make the voice stems from the WAV, not the MP3.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L007",
+  "look": "all",
+  "part": "listen",
+  "rule": "Use a repeated chorus to test word times: the same words must sit one steady distance apart.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L008",
+  "look": "all",
+  "part": "story",
+  "rule": "Show two or three looks as still pictures and let the user pick one.",
+  "by": "user",
+  "held": 2
+ },
+ {
+  "id": "L009",
+  "look": "all",
+  "part": "story",
+  "rule": "Give each sung line one literal picture inside one simple story.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L010",
+  "look": "all",
+  "part": "story",
+  "rule": "Build one growing idea with one object to follow, and make the last picture lead into the first.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L011",
+  "look": "all",
+  "part": "story",
+  "rule": "Make the first second work without sound: a strong subject and a big word, no title card.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L012",
+  "look": "all",
+  "part": "story",
+  "rule": "Prefer a known song over a making-of.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L013",
+  "look": "all",
+  "part": "story",
+  "rule": "When a place or clue is set, list what must never be shown after it.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L014",
+  "look": "all",
+  "part": "lyrics",
+  "rule": "Show every sung word; put stars inside harsh words only and change nothing else.",
+  "by": "user",
+  "held": 2
+ },
+ {
+  "id": "L015",
+  "look": "all",
+  "part": "lyrics",
+  "rule": "Put the words into the scene on real objects instead of laying captions over it.",
+  "by": "reel",
+  "not": [
+   "red-silhouette",
+   "crayon-rain"
+  ],
+  "held": 3
+ },
+ {
+  "id": "L016",
+  "look": "all",
+  "part": "lyrics",
+  "rule": "Keep a whole clause on one screen and let words arrive one by one.",
+  "by": "reel",
+  "not": [
+   "red-silhouette",
+   "crayon-rain"
+  ],
+  "held": 1
+ },
+ {
+  "id": "L017",
+  "look": "all",
+  "part": "lyrics",
+  "rule": "Hold the camera until the sung END of a word, not its start.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L018",
+  "look": "all",
+  "part": "lyrics",
+  "rule": "Clear the old line before the next line takes its place.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L019",
+  "look": "all",
+  "part": "lyrics",
+  "rule": "Keep lyrics sharp and off busy or same-coloured things; a dark plate behind them must arrive before the letters.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L020",
+  "look": "all",
+  "part": "lyrics",
+  "rule": "Fold or drop words away when they leave; do not shrink them, and throw broken letters to the sides.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L021",
+  "look": "all",
+  "part": "lyrics",
+  "rule": "On a 1080x1920 reel keep text between y 240 and y 1680.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L022",
+  "look": "canvas",
+  "part": "lyrics",
+  "rule": "Load the font before measuring any letter.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L023",
+  "look": "all",
+  "part": "build",
+  "rule": "Draw a character once and reuse that head and body in every scene.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L024",
+  "look": "all",
+  "part": "build",
+  "rule": "Give hands, arms and pose changes their own in-between drawings, or stage the scene without them.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L025",
+  "look": "all",
+  "part": "build",
+  "rule": "Pause every shot and ask what a stranger would see.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L026",
+  "look": "all",
+  "part": "build",
+  "rule": "Use original designs only: no game skins, logos, real faces or copied characters.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L027",
+  "look": "blender",
+  "part": "build",
+  "rule": "Join many small blocks or letters into one mesh per row or word.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L028",
+  "look": "blender",
+  "part": "build",
+  "rule": "Save and restore the random stream around any new object.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L029",
+  "look": "canvas",
+  "part": "build",
+  "rule": "Test the widest pose against the edge of every stored drawing.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L030",
+  "look": "all",
+  "part": "camera",
+  "rule": "Check each camera pass frame by frame for clipping through people, walls and words.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L031",
+  "look": "blender",
+  "part": "camera",
+  "rule": "On fast flights let the sign fly ahead at camera speed instead of standing still.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L032",
+  "look": "all",
+  "part": "camera",
+  "rule": "Show or hide things only where the camera cannot see them.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L033",
+  "look": "blender",
+  "part": "light",
+  "rule": "Keep coloured and beat-driven lamps off the letters.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L034",
+  "look": "blender",
+  "part": "light",
+  "rule": "Store bounced light at a fixed moment with all timed effects off.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L035",
+  "look": "blender",
+  "part": "light",
+  "rule": "Keep lamps near the lens from lighting the haze, and beat gains small.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L036",
+  "look": "all",
+  "part": "light",
+  "rule": "Never flash the whole picture more than 3 times a second.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L037",
+  "look": "all",
+  "part": "motion",
+  "rule": "Put the first changed frame one frame before the hit and ease the way out, not in.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L038",
+  "look": "canvas",
+  "part": "motion",
+  "rule": "Hold the acting at 12 drawings a second but move the camera on every frame.",
+  "by": "reel",
+  "not": [
+   "red-silhouette",
+   "crayon-rain"
+  ],
+  "held": 2
+ },
+ {
+  "id": "L039",
+  "look": "all",
+  "part": "motion",
+  "rule": "Keep a spin under about 1.3 radians per drawing.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L040",
+  "look": "blender",
+  "part": "motion",
+  "rule": "Keep turn values on the same side between motion-blur keys.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L041",
+  "look": "all",
+  "part": "motion",
+  "rule": "Shrink particles to nothing near the lens.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L042",
+  "look": "blender",
+  "part": "render",
+  "rule": "Never run more than two Blenders, and look for other sessions first.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L043",
+  "look": "all",
+  "part": "render",
+  "rule": "Make a rough moving film of the whole reel before the long render.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L044",
+  "look": "all",
+  "part": "render",
+  "rule": "Test a few frames at full size before the long render.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L045",
+  "look": "blender",
+  "part": "render",
+  "rule": "Use one sample count and one fixed noise seed for the whole film.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L046",
+  "look": "canvas",
+  "part": "render",
+  "rule": "Use 2 browser workers for full-size drawings with heavy textures.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L047",
+  "look": "all",
+  "part": "render",
+  "rule": "Do not run checks while a render uses the machine; they time out or measure wrong.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L048",
+  "look": "all",
+  "part": "finish",
+  "rule": "Write yuv420p, BT.709, limited range.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L049",
+  "look": "all",
+  "part": "finish",
+  "rule": "Measure loudness and peak of the song before the first draft and lower it until the peak is under -1 dB.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L050",
+  "look": "all",
+  "part": "finish",
+  "rule": "Also make a version without the song.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L051",
+  "look": "all",
+  "part": "check",
+  "rule": "Give the critic consecutive frames in short windows, not only contact sheets.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L052",
+  "look": "all",
+  "part": "check",
+  "rule": "Review the draft twice.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L053",
+  "look": "all",
+  "part": "check",
+  "rule": "Compare each frame change with its neighbours; over twice the median is a planned hit or a fault.",
+  "by": "reel",
+  "held": 2
+ },
+ {
+  "id": "L054",
+  "look": "all",
+  "part": "check",
+  "rule": "Look again at every fix after the full render.",
+  "by": "reel",
+  "held": 3
+ },
+ {
+  "id": "L055",
+  "look": "all",
+  "part": "post",
+  "rule": "Leave at least a day between reels, credit the artist, and note that song rights are not cleared.",
+  "by": "reel",
+  "held": 1
+ },
+ {
+  "id": "L056",
+  "look": "all",
+  "part": "render",
+  "rule": "Ask the user before making any video, even a rough draft or a test clip, and wait for a yes.",
+  "by": "user",
+  "always": true,
+  "held": 1
+ }
+]

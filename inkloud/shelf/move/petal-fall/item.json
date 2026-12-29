@@ -1,0 +1,16 @@
+{
+ "name": "petal-fall",
+ "type": "move",
+ "look": "blender",
+ "what": "Petals, leaves, ash or snow falling for ever in a box of air, drifting with the wind, never blocking the lens",
+ "use": "p=Petals(420,centre=(0,0,0),box=(26,28,9),colours=('ffb3d6','f28abf')); every frame p.set(t,camera location)",
+ "limits": "Flat little blocks, not leaf shapes. They fall through things and do not lie down. Keep the box round the camera's place",
+ "proof": "Rendered outside its reel in an empty scene, one still; the same t gives the same picture",
+ "origin": "",
+ "files": [
+  "petals.py",
+  "cubes.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

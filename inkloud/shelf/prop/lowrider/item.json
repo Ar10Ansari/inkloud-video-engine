@@ -1,0 +1,15 @@
+{
+ "name": "lowrider",
+ "type": "prop",
+ "look": "block-world",
+ "what": "A long, low open block car with turning wheels, lamps and a hopping body; own design, no badge",
+ "use": "car=Lowrider(paint=(side,lower side)); every frame car.pose(t,x,y,*bounce(beat number,beat)); y is the way driven, so the wheels turn",
+ "limits": "Needs the look's voxel.py and data folder. Drives along +y only. Three lights a car: with several cars switch car.lamps off. Seats are empty",
+ "proof": "Rendered with only voxel.py and clock.py beside it: two cars in two colours, one hopping, one still",
+ "origin": "",
+ "files": [
+  "lowrider.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

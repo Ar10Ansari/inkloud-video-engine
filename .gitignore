@@ -5,17 +5,30 @@ __pycache__/
 *.egg-info/
 build/
 dist/
-.pytest_cache/
 
 # Secrets
 .env
+.mcp.json
 
-# External checkout, optional fonts, caches and render output
+# Your reels, notes and third-party checkouts
+projects/
+instagram/
 lemo-opuscar/
 fonts/
-mve_v2_cache/
-*-v2/
+
+# Made by the engine
+inkloud/dashboard.html
+inkloud/brain/backup/
+inkloud/brain/.lock
+# pixel font and land maps made by prep.py
+inkloud/looks/block-world/data/*
+!inkloud/looks/block-world/data/cards.example.json
+
+# Media stays out of the repository
 *.mp3
 *.mp4
 *.wav
-.mcp.json
+*.m4a
+*.flac
+*.blend
+*.exr

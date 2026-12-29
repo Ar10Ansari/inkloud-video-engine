@@ -1,0 +1,16 @@
+{
+ "name": "poster-signs",
+ "type": "lettering",
+ "look": "blender",
+ "what": "Lyrics as heavy block signs with a black plate behind, slammed down on the sung moment; the alphabet is part of the file",
+ "use": "L=layout([['FIRST','BIG'],['ROW']],width,top) gives row, word, x, z, cell; o=sign(word,cell,colour); every frame slam(o,t,sung,(x,y,z))",
+ "limits": "Capitals A to Z, 2, ' - * ? and nothing else: other digits stop with a KeyError. Seen from -y. Letters below cell .08 lose their gaps",
+ "proof": "Rendered outside its reel in an empty scene: three words in two rows, one still",
+ "origin": "",
+ "files": [
+  "poster_signs.py",
+  "cubes.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

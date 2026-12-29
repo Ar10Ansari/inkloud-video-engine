@@ -1,0 +1,16 @@
+{
+ "name": "letter-smash",
+ "type": "move",
+ "look": "blender",
+ "what": "A lyric sign bursts into its own little blocks, which fly on ahead of the lens and outwards, fall and shrink away",
+ "use": "s=Smash(P,size,colour) with P the block middles in the world; every frame s.set(t-t_break, camera_y); hide the whole sign at the same moment",
+ "limits": "The camera must look and fly along +y. At most 1500 blocks a burst. Gone after 1.1 s. No shadows from the blocks",
+ "proof": "Rendered outside its reel: an empty scene, 3 words, one still; hides itself after 1.1 s",
+ "origin": "",
+ "files": [
+  "smash.py",
+  "cubes.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

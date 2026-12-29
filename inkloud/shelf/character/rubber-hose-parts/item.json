@@ -1,0 +1,16 @@
+{
+ "name": "rubber-hose-parts",
+ "type": "character",
+ "look": "canvas",
+ "what": "Gloves in five poses, shoe, pie-cut eye and eight mouths to build your own 1930s style cartoon figure; arms and legs are hoses",
+ "use": "import {glove,shoe,eye,mouth} from './parts.js' and {hose,shape,boil} from './ink.js'; draw a body, join the parts with hose(); every call is explained at the top of the file",
+ "limits": "Parts, not a figure: the reel's own character is left out on purpose. Outline weight fits a figure about 700 px high",
+ "proof": "A new page outside the reel: a new figure built from the parts, seven mouths, five gloves, one still, no page errors",
+ "origin": "",
+ "files": [
+  "parts.js",
+  "ink.js"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

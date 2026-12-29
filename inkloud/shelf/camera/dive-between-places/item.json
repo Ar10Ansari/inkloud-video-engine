@@ -1,0 +1,15 @@
+{
+ "name": "dive-between-places",
+ "type": "camera",
+ "look": "blender",
+ "what": "The camera tips up, shoots off and falls into the next place in one move, with a short tinted flash over the change",
+ "use": "place,p,q,flash=dive(t,cut,leave,arrive); leave and arrive are your own cameras (t)->(position, look point); switch the sets on 'old' or 'new'; mix flash of a tint over the finished picture",
+ "limits": "Works for places far apart (3000 units). Nothing tall may stand above the camera. Motion blur must open on the frame, never before, or the change smears. Words cannot be read during the 1.3 s before and .5 s after the cut",
+ "proof": "Run alone it prints the way: 62 units above the new place at the cut, 1.8 above its floor 1.2 s later. Against the reel's measured camera the fall is at most 4.3 units off at the start of its 62 units (here it is counted from the arrival point) and .1 at the end; the climb is new: fastest at the cut",
+ "origin": "",
+ "files": [
+  "dive.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

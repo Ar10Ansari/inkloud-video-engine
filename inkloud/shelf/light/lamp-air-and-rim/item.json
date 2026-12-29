@@ -1,0 +1,15 @@
+{
+ "name": "lamp-air-and-rim",
+ "type": "light",
+ "look": "blender",
+ "what": "Soft lit air round every lamp without fog, and two lights from behind that touch only the character",
+ "use": "a=lamp_air(places); every frame set_air(a,cam,.5+.2*beat); only_on(list of the character's objects,around=place)",
+ "limits": "The cards of air are flat: do not fly closer than their size. only_on throws no shadows. Made for night scenes, by day they show nothing",
+ "proof": "Rendered outside its reel in an empty scene, before and after, two stills",
+ "origin": "",
+ "files": [
+  "lamps.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

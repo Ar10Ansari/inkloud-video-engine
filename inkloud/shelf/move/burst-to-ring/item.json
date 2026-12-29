@@ -1,0 +1,16 @@
+{
+ "name": "burst-to-ring",
+ "type": "move",
+ "look": "blender",
+ "what": "An ending in five beats: something bursts, embers fly out, wind into a two-armed spiral, fall into one point and leap out as a ring round the last words",
+ "use": "b=BurstRing(centre,hit,wind,gone,ring,end) with the times on strong hits; every frame b.set(t,beat)",
+ "limits": "Seen along +y from about 100 units. 9100 cubes. You must hide the thing that bursts yourself. Set a glow in the finish: without one the embers look dry",
+ "proof": "The spiral was redrawn for the shelf, so that it faces the camera and needs no planets. Rendered outside its reel in an empty scene at three moments: out, winding, ring",
+ "origin": "",
+ "files": [
+  "burst_ring.py",
+  "cubes.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

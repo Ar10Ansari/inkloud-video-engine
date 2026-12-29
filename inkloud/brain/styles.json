@@ -1,0 +1,1654 @@
+{
+ "lemo/archive-lighttable": {
+  "name": "Archive Light Table",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/archive-lighttable/STYLE.md"
+ },
+ "lemo/art-deco": {
+  "name": "Art Deco",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "epic",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/art-deco/STYLE.md"
+ },
+ "lemo/ascii-crt": {
+  "name": "CRT ASCII Terminal",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "retro",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/ascii-crt/STYLE.md"
+ },
+ "lemo/assembly-line-diagram": {
+  "name": "Assembly-Line Diagram",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/assembly-line-diagram/STYLE.md"
+ },
+ "lemo/backrooms": {
+  "name": "Liminal Found Footage",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "sad",
+   "dark"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/backrooms/STYLE.md"
+ },
+ "lemo/bauhaus-shapes": {
+  "name": "Bauhaus Shapes",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "party"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/bauhaus-shapes/STYLE.md"
+ },
+ "lemo/blueprint": {
+  "name": "Blueprint",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/blueprint/STYLE.md"
+ },
+ "lemo/brick-toy": {
+  "name": "Brick Toy",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "funny"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/brick-toy/STYLE.md"
+ },
+ "lemo/briefing-board": {
+  "name": "Engineering Briefing Board",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/briefing-board/STYLE.md"
+ },
+ "lemo/caption-news": {
+  "name": "Caption News",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/caption-news/STYLE.md"
+ },
+ "lemo/cel-anime-80s": {
+  "name": "80s Cel Anime",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "nostalgic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/cel-anime-80s/STYLE.md"
+ },
+ "lemo/chalkboard": {
+  "name": "Chalkboard",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/chalkboard/STYLE.md"
+ },
+ "lemo/circuit-board": {
+  "name": "Circuit Board",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/circuit-board/STYLE.md"
+ },
+ "lemo/city-symphony": {
+  "name": "City Symphony",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "story"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/city-symphony/STYLE.md"
+ },
+ "lemo/colored-pencil": {
+  "name": "Colored-Pencil Science Illustration",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "romantic",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/colored-pencil/STYLE.md"
+ },
+ "lemo/comic-history": {
+  "name": "Comic History Cartoon",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap",
+   "funny",
+   "story"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/comic-history/STYLE.md",
+  "blocked": "needs an image generator, which we do not have"
+ },
+ "lemo/countdown": {
+  "name": "Live Countdown Split-screen",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/countdown/STYLE.md"
+ },
+ "lemo/crayon-book": {
+  "name": "Crayon Picture Book",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "nostalgic",
+   "funny",
+   "story"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/crayon-book/STYLE.md"
+ },
+ "lemo/crayon-world": {
+  "name": "Crayon World 3D",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "romantic",
+   "sad",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/crayon-world/STYLE.md"
+ },
+ "lemo/dark-documentary": {
+  "name": "Radar Sweep Documentary",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/dark-documentary/STYLE.md"
+ },
+ "lemo/dark-keynote": {
+  "name": "Dark Tech Keynote",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/dark-keynote/STYLE.md"
+ },
+ "lemo/data-physical": {
+  "name": "Data Physicalization",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/data-physical/STYLE.md"
+ },
+ "lemo/dataviz": {
+  "name": "Data Storytelling",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/dataviz/STYLE.md"
+ },
+ "lemo/desktop-flythrough": {
+  "name": "Tabletop App Flythrough",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/desktop-flythrough/STYLE.md"
+ },
+ "lemo/double-exposure": {
+  "name": "Double Exposure",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "sad",
+   "dreamy"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/double-exposure/STYLE.md"
+ },
+ "lemo/engraving": {
+  "name": "Copperplate Engraving",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "sad",
+   "epic",
+   "dark"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/engraving/STYLE.md"
+ },
+ "lemo/firefly-pointillism": {
+  "name": "Firefly Pointillism",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "dreamy"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/firefly-pointillism/STYLE.md"
+ },
+ "lemo/flat-space-explainer": {
+  "name": "Scale Zoom Explainer",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "epic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/flat-space-explainer/STYLE.md"
+ },
+ "lemo/flow-field": {
+  "name": "Flow-field Wind Lines",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "dreamy",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/flow-field/STYLE.md"
+ },
+ "lemo/game-show": {
+  "name": "Rhythm Game Show",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap",
+   "party",
+   "funny"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/game-show/STYLE.md"
+ },
+ "lemo/gilded-illumination": {
+  "name": "Gilded Illumination",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "epic",
+   "devotional"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/gilded-illumination/STYLE.md"
+ },
+ "lemo/glass-product": {
+  "name": "Glass Product Render",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/glass-product/STYLE.md"
+ },
+ "lemo/halftone-dossier": {
+  "name": "Halftone Dossier",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/halftone-dossier/STYLE.md"
+ },
+ "lemo/hardcore-info": {
+  "name": "Line-Art Cutaway",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/hardcore-info/STYLE.md"
+ },
+ "lemo/hd-2d": {
+  "name": "2.5D Pixel Art",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "rap",
+   "dreamy"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/hd-2d/STYLE.md"
+ },
+ "lemo/hologram-hud": {
+  "name": "Sci-fi Hologram HUD",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/hologram-hud/STYLE.md"
+ },
+ "lemo/impasto": {
+  "name": "Impasto Oil Painting",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "epic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/impasto/STYLE.md"
+ },
+ "lemo/ink-wash": {
+  "name": "Chinese Ink Wash",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "sad",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/ink-wash/STYLE.md"
+ },
+ "lemo/instruction-manual": {
+  "name": "Instruction Manual Art",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "funny"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/instruction-manual/STYLE.md"
+ },
+ "lemo/ipad-sketch": {
+  "name": "Tablet Sketch Explainer",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/ipad-sketch/STYLE.md"
+ },
+ "lemo/iso-infographic": {
+  "name": "Isometric Infographic",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/iso-infographic/STYLE.md"
+ },
+ "lemo/isometric-picture-book": {
+  "name": "Isometric People Scene",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "party"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/isometric-picture-book/STYLE.md"
+ },
+ "lemo/kino-montage": {
+  "name": "Constructivist Montage",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap",
+   "aggressive",
+   "epic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/kino-montage/STYLE.md"
+ },
+ "lemo/lidar-survey": {
+  "name": "LiDAR Survey",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/lidar-survey/STYLE.md"
+ },
+ "lemo/living-screencast": {
+  "name": "Mascot Screencast",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/living-screencast/STYLE.md"
+ },
+ "lemo/lowpoly-island": {
+  "name": "Low-poly Isometric Island",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "dreamy",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/lowpoly-island/STYLE.md"
+ },
+ "lemo/manga-panels": {
+  "name": "Manga Panels",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "aggressive",
+   "story"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/manga-panels/STYLE.md",
+  "blocked": "needs an image generator, which we do not have"
+ },
+ "lemo/map-explainer": {
+  "name": "3D Map Explainer",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/map-explainer/STYLE.md"
+ },
+ "lemo/marker-paper": {
+  "name": "Marker on Paper",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/marker-paper/STYLE.md"
+ },
+ "lemo/memphis-diorama": {
+  "name": "Memphis Diorama",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "party"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/memphis-diorama/STYLE.md"
+ },
+ "lemo/microgame": {
+  "name": "Microgame Frenzy",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "party",
+   "funny"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/microgame/STYLE.md"
+ },
+ "lemo/microscope": {
+  "name": "Under the Microscope",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/microscope/STYLE.md"
+ },
+ "lemo/midcentury-toon": {
+  "name": "Mid-century Cartoon",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "party",
+   "nostalgic",
+   "funny"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/midcentury-toon/STYLE.md"
+ },
+ "lemo/neon-tubes": {
+  "name": "Neon Tubes",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "party",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/neon-tubes/STYLE.md"
+ },
+ "lemo/news-package": {
+  "name": "Broadcast News Package",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/news-package/STYLE.md"
+ },
+ "lemo/newsreel": {
+  "name": "1920s Newsreel",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "nostalgic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/newsreel/STYLE.md"
+ },
+ "lemo/one-bit-dither": {
+  "name": "1-bit Dither",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "aggressive",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/one-bit-dither/STYLE.md"
+ },
+ "lemo/one-line": {
+  "name": "One-line Drawing",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "sad"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/one-line/STYLE.md"
+ },
+ "lemo/oscilloscope-math": {
+  "name": "Oscilloscope Math",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "dreamy",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/oscilloscope-math/STYLE.md"
+ },
+ "lemo/paper-lantern": {
+  "name": "Paper-cut Lightbox",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "romantic",
+   "dreamy",
+   "devotional"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/paper-lantern/STYLE.md"
+ },
+ "lemo/paper-popup": {
+  "name": "Paper Pop-up Book",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "devotional",
+   "story"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/paper-popup/STYLE.md"
+ },
+ "lemo/papercut-red": {
+  "name": "Red Paper-cut",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap",
+   "devotional"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/papercut-red/STYLE.md"
+ },
+ "lemo/pen-plotter": {
+  "name": "Pen Plotter",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "calm"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/pen-plotter/STYLE.md"
+ },
+ "lemo/pictogram-motion": {
+  "name": "Pictogram Motion",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/pictogram-motion/STYLE.md"
+ },
+ "lemo/pip-simulation": {
+  "name": "Blob Simulation",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "party"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/pip-simulation/STYLE.md"
+ },
+ "lemo/pixel-rpg": {
+  "name": "16-bit Pixel RPG",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap",
+   "nostalgic",
+   "retro",
+   "story"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/pixel-rpg/STYLE.md"
+ },
+ "lemo/pop-art": {
+  "name": "Pop Art",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "party",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/pop-art/STYLE.md"
+ },
+ "lemo/precise-mechanism": {
+  "name": "Color-Coded Mechanism",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/precise-mechanism/STYLE.md"
+ },
+ "lemo/printed-long-take": {
+  "name": "Scratchboard Long Take",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "rap",
+   "aggressive",
+   "dark"
+  ],
+  "proven": true,
+  "guide": "lemo-opuscar/styles/printed-long-take/STYLE.md"
+ },
+ "lemo/risograph": {
+  "name": "Risograph Print",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/risograph/STYLE.md"
+ },
+ "lemo/rubber-hose": {
+  "name": "1930s Rubber Hose Cartoon",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "nostalgic",
+   "funny",
+   "retro"
+  ],
+  "proven": true,
+  "guide": "lemo-opuscar/styles/rubber-hose/STYLE.md"
+ },
+ "lemo/satellite-briefing": {
+  "name": "Satellite Briefing",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/satellite-briefing/STYLE.md"
+ },
+ "lemo/scifi-toon": {
+  "name": "Sci-Fi Sitcom Toon",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "funny"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/scifi-toon/STYLE.md"
+ },
+ "lemo/scratch-film": {
+  "name": "Scratch Film",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap",
+   "aggressive",
+   "dark"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/scratch-film/STYLE.md"
+ },
+ "lemo/security-xray": {
+  "name": "Security X-ray",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "rap",
+   "dark"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/security-xray/STYLE.md"
+ },
+ "lemo/shadow-puppet": {
+  "name": "Shadow Puppetry",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "sad",
+   "dark",
+   "devotional"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/shadow-puppet/STYLE.md"
+ },
+ "lemo/silent-film": {
+  "name": "1920s Silent Film",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "sad",
+   "nostalgic",
+   "dark",
+   "story"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/silent-film/STYLE.md"
+ },
+ "lemo/silhouette-rhythm": {
+  "name": "Silhouette Rhythm",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "sad"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/silhouette-rhythm/STYLE.md"
+ },
+ "lemo/silkscreen-poster": {
+  "name": "Silkscreen Travel Poster",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "nostalgic",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/silkscreen-poster/STYLE.md"
+ },
+ "lemo/sketchnote": {
+  "name": "Sketchnote",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/sketchnote/STYLE.md"
+ },
+ "lemo/spreadsheet": {
+  "name": "Spreadsheet Film",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/spreadsheet/STYLE.md"
+ },
+ "lemo/spy-titles": {
+  "name": "60s Spy Title Sequence",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "retro",
+   "story"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/spy-titles/STYLE.md"
+ },
+ "lemo/stained-glass": {
+  "name": "Stained Glass",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "epic",
+   "devotional"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/stained-glass/STYLE.md"
+ },
+ "lemo/stick-explainer": {
+  "name": "Stick-figure Explainer",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "funny"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/stick-explainer/STYLE.md"
+ },
+ "lemo/swiss-motion": {
+  "name": "Swiss Motion Graphics",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/swiss-motion/STYLE.md"
+ },
+ "lemo/teardown": {
+  "name": "Exploded Teardown",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/teardown/STYLE.md"
+ },
+ "lemo/telestrator": {
+  "name": "Sports Telestrator",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/telestrator/STYLE.md"
+ },
+ "lemo/text-flash-cuts": {
+  "name": "Text Flash Cuts",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "rap",
+   "aggressive"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/text-flash-cuts/STYLE.md",
+  "blocked": "needs an image generator, which we do not have"
+ },
+ "lemo/thermal-camera": {
+  "name": "Thermal Camera",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "rap",
+   "aggressive"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/thermal-camera/STYLE.md"
+ },
+ "lemo/tilt-shift": {
+  "name": "Tilt-Shift Miniature",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [
+   "calm"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/tilt-shift/STYLE.md"
+ },
+ "lemo/transit-map": {
+  "name": "Transit Map",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/transit-map/STYLE.md"
+ },
+ "lemo/ukiyoe": {
+  "name": "Ukiyo-e",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "epic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/ukiyoe/STYLE.md"
+ },
+ "lemo/urban-sketch": {
+  "name": "Urban Sketch · Pen & Wash",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "calm"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/urban-sketch/STYLE.md"
+ },
+ "lemo/vintage-collage": {
+  "name": "Vintage Engraving Collage",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "nostalgic"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/vintage-collage/STYLE.md"
+ },
+ "lemo/visual-investigation": {
+  "name": "Visual Investigation",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/visual-investigation/STYLE.md"
+ },
+ "lemo/watercolor": {
+  "name": "Watercolor Brush",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "romantic",
+   "sad",
+   "dreamy",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/watercolor/STYLE.md"
+ },
+ "lemo/white-model": {
+  "name": "Projection-Mapped Model",
+  "look": "lemo",
+  "kind": "3d",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/white-model/STYLE.md"
+ },
+ "lemo/whiteboard": {
+  "name": "Whiteboard Explainer",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/whiteboard/STYLE.md"
+ },
+ "lemo/woodcut": {
+  "name": "Woodcut Print",
+  "look": "lemo",
+  "kind": "drawn",
+  "moods": [
+   "sad",
+   "aggressive",
+   "dark"
+  ],
+  "proven": false,
+  "guide": "lemo-opuscar/styles/woodcut/STYLE.md"
+ },
+ "block-world/anaglyph": {
+  "name": "Anaglyph",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "red-cyan 3D: near blocks come forward and the sky falls back (needs red-cyan glasses)",
+  "moods": [
+   "party",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/anime_90s": {
+  "name": "Anime 90s",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "90s anime cel: flat colour, blue shadows, thin lines, soft bloom, characters on twos",
+  "moods": [
+   "romantic",
+   "nostalgic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/ascii": {
+  "name": "Ascii",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "full-colour text characters on black, edges drawn with line characters",
+  "moods": [
+   "dark",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/clay_stop_motion": {
+  "name": "Clay stop motion",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "plasticine stop-motion: lumpy shapes, finger marks, held on twos with boil and light flicker",
+  "moods": [
+   "party",
+   "funny",
+   "story"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/comic_toon": {
+  "name": "Comic toon",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "comic panel: violet shadows, halftone dots, heavy black lines, speed lines on the drops",
+  "moods": [
+   "rap",
+   "party",
+   "funny",
+   "story"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/datamosh": {
+  "name": "Datamosh",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "at each big moment the old picture smears along with the new shot",
+  "moods": [
+   "aggressive",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/golden_hour": {
+  "name": "Golden hour",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "low warm sun, long shadows, sky-blue shade, hazy distance and soft bloom",
+  "moods": [
+   "romantic",
+   "dreamy",
+   "nostalgic",
+   "epic",
+   "devotional"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/hand_painted": {
+  "name": "Hand painted",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "painted blocks: oil dabs, watercolour washes or wax crayon (PAINT=oil|watercolour|crayon)",
+  "moods": [
+   "romantic",
+   "epic",
+   "devotional"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/hologram": {
+  "name": "Hologram",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "the block world as a flickering blue projection with wireframe block edges and scanlines",
+  "moods": [
+   "dreamy",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/isometric": {
+  "name": "Isometric",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "angled bird's-eye view, like a small model of the world",
+  "moods": [
+   "epic",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/limited_palette": {
+  "name": "Limited palette",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "eight colours per place, big pixels, ordered dither",
+  "moods": [
+   "rap",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/matrix_rain": {
+  "name": "Matrix rain",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "green falling glyphs with the block world showing through them",
+  "moods": [
+   "dark",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/neon_rain": {
+  "name": "Neon rain",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "rainy night: neon signs, wet glossy ground, pink and cyan light, rain",
+  "moods": [
+   "sad",
+   "rap"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/night_vision": {
+  "name": "Night vision",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "green intensified night image with bloom, grain and a scope mask",
+  "moods": [
+   "rap",
+   "aggressive",
+   "dark"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/noir_one_colour": {
+  "name": "Noir one colour",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "hard black and white, red alone kept in colour",
+  "moods": [
+   "sad",
+   "rap",
+   "aggressive",
+   "dark"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/pencil_ink": {
+  "name": "Pencil ink",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "pencil and ink on paper: cross-hatched shadows, sketchy outlines, faint colour wash",
+  "moods": [
+   "sad",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/pixel_sort": {
+  "name": "Pixel sort",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "parts of the picture melt into sorted streaks on the beat, heavily at the big moments",
+  "moods": [
+   "aggressive",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/point_dissolve": {
+  "name": "Point dissolve",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "blocks and characters break into rising colour slivers at each change of place, with dust and floor glow",
+  "moods": [
+   "sad",
+   "dreamy"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/popup_book": {
+  "name": "Popup book",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "pop-up paper book: matte card colours, sets spring up in a wave, pages turn at the cuts",
+  "moods": [
+   "romantic",
+   "devotional",
+   "story"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/ps1": {
+  "name": "Ps1",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "32-bit console: wobbling corners, big pixels, 15-bit dithered colour, close fog",
+  "moods": [
+   "rap",
+   "nostalgic",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/storybook": {
+  "name": "Storybook",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "storybook page: two flat tones, hard shadows, brown ink lines, painted patches and cloud shadows",
+  "moods": [
+   "romantic",
+   "funny",
+   "calm",
+   "story"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/synthwave": {
+  "name": "Synthwave",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "neon grid ground, striped sunset sun, towers that move to the beat",
+  "moods": [
+   "party",
+   "dreamy",
+   "retro",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/thermal": {
+  "name": "Thermal",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "heat camera: hot people and lamps against a cold blue world",
+  "moods": [
+   "aggressive"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/tilt_shift": {
+  "name": "Tilt shift",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "tabletop miniature: a narrow sharp band, toy colours, stop-motion figures",
+  "moods": [
+   "dreamy",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/toy_bricks": {
+  "name": "Toy bricks",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "glossy plastic toy bricks: studs on open tops, thin gaps, solid colours",
+  "moods": [
+   "party",
+   "funny"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/vhs_crt": {
+  "name": "Vhs crt",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "worn VHS tape on a curved CRT: colour bleed, jitter, tracking band, scanlines",
+  "moods": [
+   "rap",
+   "nostalgic",
+   "retro"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/weathered": {
+  "name": "Weathered",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "worn and grimy: chipped edges, ground dirt, rain streaks, moss, stained planets",
+  "moods": [
+   "sad",
+   "nostalgic",
+   "dark"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/woodcut_blueprint": {
+  "name": "Woodcut blueprint",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "colour woodcut on the ground, white-on-blue blueprint in space (PRINT=auto|woodcut|blueprint)",
+  "moods": [
+   "epic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/block-world/workshop/scripts/styles/README.md"
+ },
+ "block-world/classic": {
+  "name": "Block world, approved look",
+  "look": "block-world",
+  "kind": "3d",
+  "moods": [
+   "epic",
+   "sad",
+   "romantic",
+   "dreamy",
+   "rap",
+   "nostalgic"
+  ],
+  "proven": true,
+  "guide": "inkloud/looks/block-world/GUIDE.md"
+ },
+ "paper-theatre/dark": {
+  "name": "Dark pop-up book",
+  "look": "paper-theatre",
+  "kind": "3d",
+  "moods": [
+   "romantic",
+   "dark",
+   "story",
+   "epic",
+   "sad"
+  ],
+  "proven": true,
+  "guide": "inkloud/looks/paper-theatre/GUIDE.md"
+ },
+ "crayon-rain/classic": {
+  "name": "Crayon rain",
+  "look": "crayon-rain",
+  "kind": "drawn",
+  "moods": [
+   "sad",
+   "calm",
+   "romantic"
+  ],
+  "proven": true,
+  "guide": "inkloud/looks/crayon-rain/GUIDE.md"
+ },
+ "red-silhouette/classic": {
+  "name": "Red silhouette",
+  "look": "red-silhouette",
+  "kind": "drawn",
+  "moods": [
+   "sad",
+   "calm",
+   "dark"
+  ],
+  "proven": true,
+  "guide": "inkloud/looks/red-silhouette/GUIDE.md"
+ },
+ "paper-theatre/stitched-country": {
+  "name": "Stitched country",
+  "look": "paper-theatre",
+  "kind": "3d",
+  "what": "a quilt landscape at night; one red thread leads the camera and sews each word as it is sung",
+  "moods": [
+   "romantic",
+   "nostalgic",
+   "sad",
+   "calm",
+   "story"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/stitched-country/GUIDE.md",
+  "source": "https://elements.envato.com/learn/3d-design-trends",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   120,
+   300
+  ]
+ },
+ "paper-theatre/weather-under-glass": {
+  "name": "Weather under glass",
+  "look": "paper-theatre",
+  "kind": "3d",
+  "what": "small storms in glass domes on a dark shelf; the camera slips through the glass and rides inside",
+  "moods": [
+   "dreamy",
+   "sad",
+   "romantic",
+   "dark",
+   "epic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/weather-under-glass/GUIDE.md",
+  "source": "https://memorabl.es/inspiration/best-3d-design-2026",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   240,
+   660
+  ]
+ },
+ "paper-theatre/hot-metal": {
+  "name": "Hot metal",
+  "look": "paper-theatre",
+  "kind": "3d",
+  "what": "a night foundry pours glowing metal into letters; a press stamps on the beat and leaves chrome type",
+  "moods": [
+   "rap",
+   "aggressive",
+   "epic",
+   "dark",
+   "electronic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/hot-metal/GUIDE.md",
+  "source": "https://memorabl.es/inspiration/chrome-and-liquid-metal",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   180,
+   450
+  ]
+ },
+ "block-world/painted-convoy": {
+  "name": "Painted convoy",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "hand-painted Indian goods trucks roll through mustard fields; each line is one truck and its side boards flip over on the sung words",
+  "moods": [
+   "party",
+   "rap",
+   "funny",
+   "nostalgic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/painted-convoy/GUIDE.md",
+  "source": "https://hyperallergic.com/india-vibrant-idiosyncratic-truck-art",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   30,
+   55
+  ]
+ },
+ "block-world/lamp-river": {
+  "name": "Lamp river",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "a black river at night from above; brass letter trays float by and a flame runs along their wicks to light each sung word",
+  "moods": [
+   "devotional",
+   "romantic",
+   "sad",
+   "calm"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/lamp-river/GUIDE.md",
+  "source": "https://en.wikipedia.org/wiki/Dev_Deepavali_(Varanasi)",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   30,
+   60
+  ]
+ },
+ "block-world/kite-rooftops": {
+  "name": "Kite rooftops",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "the camera flies like a kite over an old town; each word is a string of glowing paper kites that snaps tight as it is sung",
+  "moods": [
+   "romantic",
+   "dreamy",
+   "party",
+   "nostalgic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/kite-rooftops/GUIDE.md",
+  "source": "https://shop.amarchitrakatha.com/blogs/news/uttarayan-skies-the-history-of-kite-flying-in-india",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   35,
+   55
+  ]
+ },
+ "block-world/rod-field": {
+  "name": "Rod field",
+  "look": "block-world",
+  "kind": "3d",
+  "what": "a black floor of 70,000 rods breathes with the sound; words push up and show the hot colour hidden on the rods' sides",
+  "moods": [
+   "electronic",
+   "aggressive",
+   "dark",
+   "rap",
+   "epic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/rod-field/GUIDE.md",
+  "source": "https://80.lv/articles/awesome-pin-screen-animation-made-with-blender-s-geometry-nodes",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   30,
+   55
+  ]
+ },
+ "paper-theatre/carved-light": {
+  "name": "Carved light",
+  "look": "paper-theatre",
+  "kind": "3d",
+  "what": "Marble slabs with cut-through words hang in a sandstone hall; shutters open on each sung word and the sun writes the line on the floor",
+  "moods": [
+   "sad",
+   "calm",
+   "romantic",
+   "devotional"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/carved-light/GUIDE.md",
+  "source": "https://en.wikipedia.org/wiki/Jali",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   40,
+   75
+  ],
+  "formats": [
+   "4x5",
+   "9x16"
+  ]
+ },
+ "paper-theatre/bangle-tunnel": {
+  "name": "Bangle tunnel",
+  "look": "paper-theatre",
+  "kind": "3d",
+  "what": "A glide through the inside of an endless stack of sunlit glass bangles; milk-glass words hang ahead and open like a curtain",
+  "moods": [
+   "romantic",
+   "party",
+   "dreamy"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/bangle-tunnel/GUIDE.md",
+  "source": "https://www.maxon.net/en/article/dblg-designs-a-flight-of-fantasy-for-decca-classics",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   30,
+   60
+  ],
+  "formats": [
+   "4x5",
+   "9x16"
+  ]
+ },
+ "paper-theatre/powder-drum": {
+  "name": "Powder drum",
+  "look": "paper-theatre",
+  "kind": "3d",
+  "what": "Festival powder on a drum skin jumps on every strong hit and lands as the next words",
+  "moods": [
+   "rap",
+   "aggressive",
+   "party",
+   "epic"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/powder-drum/GUIDE.md",
+  "source": "https://en.wikipedia.org/wiki/Chladni_figure",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   40,
+   75
+  ],
+  "formats": [
+   "4x5",
+   "9x16"
+  ]
+ },
+ "paper-theatre/sugar-coil": {
+  "name": "Sugar coil",
+  "look": "paper-theatre",
+  "kind": "3d",
+  "what": "Straight down into a sweet-maker's pan that turns like a record: batter writes each line in shining orange coils",
+  "moods": [
+   "party",
+   "funny",
+   "romantic",
+   "story"
+  ],
+  "proven": false,
+  "guide": "inkloud/looks/new/sugar-coil/GUIDE.md",
+  "source": "https://www.adobe.com/express/learn/blog/design-trends-2027",
+  "date": "2026-12-28",
+  "plan": true,
+  "guess": [
+   40,
+   75
+  ],
+  "formats": [
+   "4x5",
+   "9x16"
+  ]
+ }
+}

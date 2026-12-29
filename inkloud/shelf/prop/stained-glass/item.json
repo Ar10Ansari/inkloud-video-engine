@@ -1,0 +1,15 @@
+{
+ "name": "stained-glass",
+ "type": "prop",
+ "look": "blender",
+ "what": "A leaded church window with random coloured panes that glows by itself; every seed is another window",
+ "use": "w=window(seed,glow=1.5,warm=False,width=3,height=7); set w.location; three or four seeds are enough for a wall",
+ "limits": "It shines but hardly lights the room: add coloured lamps. Seen close (under 2 m) the picture's 320 x 800 dots show. Faces -y",
+ "proof": "Rendered outside its reel in an empty scene: three seeds, one still",
+ "origin": "",
+ "files": [
+  "stained_glass.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

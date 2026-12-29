@@ -1,0 +1,15 @@
+{
+ "name": "block-courier",
+ "type": "character",
+ "look": "block-world",
+ "what": "A block boy with teal hoodie and red scarf who walks, carries, waves, nods, cries and sings",
+ "use": "b=Courier(); every frame b.pose(T(place)@RZ(turn),walk=beat number,carry=0..1,tail=scarf angles); b.face('sad',mouth='open'); use move/scarf-swing for the scarf",
+ "limits": "Needs the look's voxel.py and data folder. No smile yet. Stiff arms and legs without elbows or knees. The body has the look's usual block-figure proportions: never name or dress it after a game",
+ "proof": "Rendered with only voxel.py and clock.py beside it: four poses and faces, one still",
+ "origin": "",
+ "files": [
+  "courier.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

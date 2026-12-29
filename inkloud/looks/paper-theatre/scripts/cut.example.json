@@ -1,0 +1,14 @@
+{
+ "start": 0.0,
+ "dur": 30.0,
+ "fix": {},
+ "cards": [
+  [
+   "FIRST ROW",
+   "SECOND ROW"
+  ],
+  [
+   "ONE BIG WORD"
+  ]
+ ]
+}

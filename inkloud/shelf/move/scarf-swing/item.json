@@ -1,0 +1,15 @@
+{
+ "name": "scarf-swing",
+ "type": "move",
+ "look": "blender",
+ "what": "A scarf end, hair, a chain or a lamp follows late, swings past and settles instead of moving stiffly with its wearer",
+ "use": "s=Spring(drive(move),seconds,half=.10,bounce=.75); a=s(t) gives (forward, sideways) angles for the part; move(t)->(height, turn). half .09 light scarf, .16 heavy hair",
+ "limits": "One stiff piece on a hinge, no cloth, no touching of the body: keep the angles under about 1. drive() is made for a walking or turning figure",
+ "proof": "Run alone it prints a turn: stiff part at -.68, sprung part reaches -.74 a quarter second later, swings to +.20, rests after about a second. Still: six moments of that turn",
+ "origin": "",
+ "files": [
+  "spring_part.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

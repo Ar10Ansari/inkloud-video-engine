@@ -1,0 +1,16 @@
+{
+ "name": "cut-paper-capitals",
+ "type": "lettering",
+ "look": "canvas",
+ "what": "Hand-cut looking capitals with a coloured side, thick outline and drop shadow, breathing like drawn film",
+ "use": "import {word,LOOKS} from './capitals.js'; word(g,'FOURTH',540,900,240,{wide:900,rot:-.04,look:LOOKS.warm}); set boil.n from ink.js to the drawing number, 12 a second",
+ "limits": "A to Z, 1 2 3 4 ' , ? only; canWrite(text) tells. Sizes are for a 1080 wide canvas. In the dark look the white shine line shows inside digits",
+ "proof": "A new page outside the reel: 4 lines in 4 looks, one still, no page errors",
+ "origin": "",
+ "files": [
+  "capitals.js",
+  "ink.js"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

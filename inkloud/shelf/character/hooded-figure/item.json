@@ -1,0 +1,15 @@
+{
+ "name": "hooded-figure",
+ "type": "character",
+ "look": "blender",
+ "what": "A faceless hooded figure in a pleated robe with a thin cold light round its edge",
+ "use": "o=hooded(); again(o,place,turn) for more of them (shared meshes); move the parent",
+ "limits": "No arms, no joints, no face: let it stand, turn, slide or sink. Dark on purpose, so it needs something lighter behind it",
+ "proof": "Rendered outside its reel in an empty scene: three figures, one still",
+ "origin": "",
+ "files": [
+  "hooded.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}

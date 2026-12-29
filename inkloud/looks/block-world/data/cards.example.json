@@ -1,0 +1,8 @@
+{"cards": [
+  {"host": "B", "out": 6.0, "width": 0.8, "y": 0.1, "rows": [[1, [["WORD", "#0", "cream"], ["WORD", "#1", "cream"]]], [1.15, [["KEY", "#2", "rose"]]]]},
+  {"host": "B", "out": 19.0, "width": 0.7, "y": 0.06, "rows": [[1.7, [["KEY", "#3", "coral"]]]]},
+  {"host": "cam", "out": 25.0, "width": 0.74, "y": 0, "rows": [[1.25, [["WORD", "#4", "cream"]]]], "curve": false},
+  {"host": "A", "out": 30.9, "width": 0.7, "y": 0.02, "rows": [[1, [["LEFT", "#5", "cream"]]]]},
+  {"host": "B", "out": 30.9, "width": 0.66, "y": 0.02, "rows": [[1, [["RIGHT", "#6", "cream"]]]]},
+  {"host": "end", "out": 39.15, "width": 0.74, "y": 0, "rows": [[1.1, [["SONG", 37.55, "cream"], ["TITLE", 37.65, "coral"]]], [0.4, [["ARTIST", 37.98, "ffc98a"]]]], "curve": false}
+]}

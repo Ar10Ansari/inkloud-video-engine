@@ -1,128 +1,130 @@
 # Inkloud Video Engine
 
-Turns a song and its lyrics into a lyric music video (16:9 or 9:16). The Python package and command are named `mve-v2`.
+Makes lyric music videos (9:16, 4:5 or 16:9) from a song and its lyrics. It is
+built to be driven by [Claude Code](https://claude.com/claude-code): a
+command-line program keeps the order of work, the checks and a memory of what
+worked, a skill runs the job, and twelve agents do the parts. You supply the
+song, and you say yes before any video is made.
 
-The pipeline:
-
-1. analyses the audio (tempo, key, sections, word timings) and the lyrics
-   (English, Devanagari or romanised Hindi/Urdu/Punjabi);
-2. plans scenes with a creative director: Gemini, an OpenAI-compatible API, or
-   a local rule-based one;
-3. finds or generates a moving background per scene (stock video, AI video or
-   built-in WebGL shaders) and scores each candidate;
-4. renders the lyrics over them and muxes the audio with FFmpeg.
+It is not a one-command renderer. A reel is directed, built and checked in
+stages, and several looks expect the agent to write or retime scene code for
+each song.
 
 ## Layout
 
 | Path | Contents |
 | --- | --- |
-| `mve_v2/` | The Python engine and its tests |
-| `skills/` | Three agent skills for hand-directed lyric reels |
+| `inkloud/inkloud.py` | Stages, look choice, approvals and memory |
+| `inkloud/studio.py` | Storyboard sheets, openings, shared parts, scores, results, dashboard |
+| `inkloud/check.py` | Measures a finished video (size, black or frozen frames, flashing, loudness, sound sync) |
+| `inkloud/tools/` | Word timing, beats, contact sheets and fault finding; copied into each reel |
+| `inkloud/looks/` | The looks and their guides |
+| `inkloud/shelf/` | Characters, props, lights, moves and camera paths to reuse |
+| `inkloud/brain/` | Memory: lessons, styles and looks |
+| `inkloud/tests/` | Tests of the program and of the video checker |
+| `.claude/` | The `/inkloud` skill and its agents |
 | `tools/blender/` | Launcher for a local Blender MCP server |
 
-## Status
+[`inkloud/README.md`](inkloud/README.md) describes the engine,
+[`inkloud/STYLES.md`](inkloud/STYLES.md) lists the styles.
 
-Tested only on Windows 11 with Python 3.11, Node 24 and FFmpeg 9.1.
+## Looks
 
-- A smoke run with a generated tone, shader backgrounds and the local director
-  produced a 1920x1080 H.264/AAC video. The audio analysis step was replaced
-  with fixed test data in that run.
-- **Real audio analysis has not been run from this copy.** It needs the `audio`
-  extra and downloads model weights on first use.
-- The online providers (Gemini, OpenAI-compatible, fal, Pexels, Pixabay,
-  Wikimedia, NASA) were not run against their real services.
-- The clone and `npm install` steps below were not run; an existing
-  lemo-opuscar checkout was used.
-- The copies of the skills in `skills/` were adapted for this repository (paths
-  and inputs). They have been byte-compiled, and `film.py` rendered a few
-  low-resolution frames from placeholder data. No full reel has been produced
-  from them here, and the Blender MCP launcher has not been run from this copy.
+| Look | What it makes | What ships |
+| --- | --- | --- |
+| Block world | 9:16 or 4:5 block-world film in Blender EEVEE | Engine and one 40 s choreography to retime |
+| Paper theatre | 4:5 pop-up book in Blender Cycles | Engine, prop drawings and a sample shot |
+| Crayon rain | 16:9 crayon-rain Devanagari video from your own images and clips | Alignment and media-prep scripts; the agent writes the renderer |
+| Red silhouette | 16:9 still red figures, cuts on the beat | Alignment and beat script; the agent writes the renderer |
+| Lemo-Opuscar | 99 browser-drawn styles | A guide only; the library is third-party and not included |
+
+Not finished:
+
+- The 28 extra Block world styles in `inkloud/looks/block-world/workshop` have
+  never been rendered or seen.
+- The styles under `inkloud/looks/new/` are written guides without code.
 
 ## Requirements
 
-- Python 3.11+
-- FFmpeg 7+ (`ffmpeg` and `ffprobe` on `PATH`)
-- Node.js 20+
-- [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar), a separate project
-  whose render scripts drive headless Chromium. It is required for rendering and
-  is not included here.
-- A POSIX shell for audio muxing (Git Bash on Windows)
+- Python 3.11+ with `numpy` and Pillow
+- FFmpeg (`ffmpeg` and `ffprobe` on `PATH`)
+- For word timing and beats: `torch`, `torchaudio`, `demucs`, `librosa`,
+  `soundfile`, `scipy` (and `numba`). They can live in a separate environment.
+- Blender for Block world and Paper theatre
+- Git Bash (or another POSIX shell) for the Block world shell scripts
+
+The program was written on Windows. Contact sheets use Windows fonts and fall
+back to Pillow's default font elsewhere.
 
 ## Install
 
 ```sh
 python -m venv .venv
 .venv/Scripts/activate          # Linux/macOS: source .venv/bin/activate
-pip install -e ".[dev]"         # add ,audio for analysis and ,gemini for Gemini
-
-git clone https://github.com/lemomo-ai/lemo-opuscar
-cd lemo-opuscar
-npm install
-node node_modules/playwright-core/cli.js install chromium-headless-shell
-cd ..
+pip install -e .                # add ".[audio]" for word timing and beats
 ```
 
-## Run
+Then set what differs from the defaults (see `.env.example`):
+
+| Variable | Used for | Default |
+| --- | --- | --- |
+| `INKLOUD_AUDIO_PYTHON` | Python with the audio packages | `python` |
+| `BLENDER_EXE` | Blender | `blender` on `PATH` |
+| `INKLOUD_ROOT` | folder that holds `projects/` | the repository root |
+| `INKLOUD_BRAIN` | memory folder | `inkloud/brain` |
+| `INKLOUD_HANDLE` | name drawn on the phone preview | `yourpage` |
+| `PAPER_FONT` | letter font of Paper theatre | `palab.ttf` (Palatino Linotype) |
+| `BLOCKWORLD_FONT` | font for the Block world pixel letters | `georgiab.ttf` (Georgia Bold) |
+| `WORLD_ATLAS_JSON` | path to `countries-110m.json`, for `prep.py` | not set |
+
+The program does not load `.env` files.
+
+Block world needs its pixel font and land maps once. Get `countries-110m.json`
+from [world-atlas](https://github.com/topojson/world-atlas), then:
 
 ```sh
-mve-v2 --audio song.mp3 --lyrics lyrics.txt --title "Song" --artist "Artist" \
-  --aspect 9:16 --out out-dir
+WORLD_ATLAS_JSON=/path/to/countries-110m.json python inkloud/looks/block-world/scripts/prep.py
 ```
 
-Lyrics are plain text, one line per phrase. Lines such as `[Chorus]` are
-skipped and `|` splits a line. `--stills-only` stops after the preview stills;
-`--director semantic_local` avoids calling an online director. Run `mve-v2 --help`
-for all options.
+## Use
 
-With default settings the pipeline uses the network and any API keys it finds:
+In Claude Code, open the repository and type `/inkloud` with a song and its
+lyrics. The program can also be run by hand:
 
-- stock video is searched and downloaded from Wikimedia Commons and NASA, and
-  from Pexels or Pixabay if `PEXELS_API_KEY` or `PIXABAY_API_KEY` is set;
-- `GEMINI_API_KEY` or `GOOGLE_API_KEY` sends the song analysis and lyrics to
-  Gemini for direction, sends frames and lyrics to Gemini for scoring, and can
-  request Veo video (direction and scoring also need the `gemini` extra, as does
-  Veo);
-- `OPENAI_API_KEY` sends the song analysis and lyrics to the OpenAI-compatible
-  endpoint for direction, if Gemini is not used or fails;
-- `FAL_KEY` can request fal.ai video.
-
-These calls may be billed. Each run makes at most `max_ai_video_clips` (2) AI
-video requests, rejected clips included, and stops Gemini frame scoring after
-`max_gemini_calls` (4) Gemini calls. `max_ai_cost_usd` (1.50) is checked against
-a rough estimate of 0.35 per video request, not against your provider's prices.
-
-To use only the built-in shaders and call no online provider, use Python (audio
-analysis may still download its model weights):
-
-```python
-from pathlib import Path
-from mve_v2.config import EngineConfig
-from mve_v2.pipeline import run_music_video_v2
-
-cfg = EngineConfig(director_provider="semantic_local",
-                   allow_stock_video=False, allow_ai_video=False,
-                   allow_gemini_vision=False)
-run_music_video_v2(Path("song.mp3"), Path("lyrics.txt").read_text("utf-8"),
-                   "Song", out_dir=Path("out-dir"), cfg=cfg)
+```sh
+python inkloud/inkloud.py -h                 # all commands
+python inkloud/inkloud.py status
+python inkloud/inkloud.py styles --mood romantic --kind 3d
+python inkloud/inkloud.py new my-reel --song song.mp3 --format 9x16
 ```
 
-## Skills
+The stages are listen, look, plan, board, draft, review, render, finish, check,
+send and learn. Each needs proof before the next one opens.
 
-The skills are instructions and scripts for a coding agent such as Claude Code.
-They are separate from the `mve-v2` pipeline. To use one, copy its folder into
-`.claude/skills/` in your project.
+**Your memory is stored in tracked files.** Making reels writes song names,
+choices and results into `inkloud/brain/`, and shared parts into
+`inkloud/shelf/`. Do not commit those changes to a public fork unless you mean
+to publish them. Reels themselves go to `projects/`, which git ignores.
 
-| Skill | What it makes | What ships |
-| --- | --- | --- |
-| `block-world-lyrics` | 9:16 block-world lyric film in Blender | Engine and one example 40 s film to retime |
-| `crayon-rain-lyrics` | 16:9 crayon-rain Devanagari lyric video | Alignment and media-prep scripts; the agent writes the renderer |
-| `red-silhouette-lyrics` | 16:9 red-silhouette lyric video | Alignment and beat script; the agent writes the renderer |
+## Tests
 
-Each `SKILL.md` lists what you need: your own song, lyrics, images or clips,
-and Python packages beyond those in `pyproject.toml` (for example Demucs,
-OpenCV, torchvision or soundfile). The block-world pixel font and land maps are
-generated by `scripts/prep.py`, which needs a `countries-110m.json` from
-[world-atlas](https://github.com/topojson/world-atlas) and a serif bold font.
+```sh
+python inkloud/tests/test_engine.py
+python inkloud/tests/test_check.py
+```
+
+Both use made-up sound and short films in a temporary folder.
+
+## What has been run from this copy
+
+On Windows 11 with Python 3.14 and FFmpeg 9.1:
+
+- `test_engine.py`: 173 of 173 checks passed.
+- `test_check.py`: all 13 planted-fault cases passed.
+
+Not run from this copy: word timing and beat analysis (they download model
+weights on first use), any full Blender render, the browser-drawn looks and the
+Blender MCP launcher.
 
 ## Blender MCP
 
@@ -132,36 +134,8 @@ here) and `uv` for `uvx`. Set `BLENDER_EXE` or put `blender` on `PATH`, then
 copy `.mcp.json.example` to `.mcp.json`. The launcher also turns on the
 add-on's Poly Haven downloads.
 
-## Configuration
-
-Set these as environment variables (see `.env.example`).
-
-| Variable | Default |
-| --- | --- |
-| `MVE_LEMO_ROOT` | `./lemo-opuscar` |
-| `MVE_WORKSPACE` (output when `--out` is omitted) | current folder |
-| `MVE_CACHE_DIR` | `./mve_v2_cache` |
-| `MVE_FONTS_DIR` | `./fonts` |
-| `MVE_AUDIO_PYTHON` (interpreter with the `audio` packages, used if the current one lacks them) | current interpreter |
-| `MVE_SH` | Git Bash if installed, else `sh` |
-| `MVE_CONTACT` (email or URL sent in the User-Agent to stock sites) | not set |
-
-Fonts are not shipped. Without them the browser uses fallback fonts and logs a
-warning for each. The file names looked for are listed in
-`mve_v2/renderer/bridge.py`.
-
-## Tests
-
-```sh
-pytest -rs
-```
-
-Tests that need the renderer or a sample audio file (`MVE_TEST_AUDIO`) are
-skipped when it is absent. The live download test runs only with
-`MVE_LIVE_TESTS=1`.
-
 ## Licence
 
-MIT, see `LICENSE`. Third-party code, tools, models and media are covered in
+MIT, see `LICENSE`. Third-party tools, models, data and fonts are covered in
 `THIRD_PARTY_NOTICES.md`. You are responsible for the rights to the song and
 lyrics you use.

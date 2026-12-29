@@ -1,30 +1,20 @@
-[build-system]
-requires = ["setuptools>=77"]
-build-backend = "setuptools.build_meta"
-
 [project]
-name = "mve-v2"
-version = "2.0.0"
-description = "Turns a song and its lyrics into a lyric music video."
+name = "inkloud-video-engine"
+version = "3.0.0"
+description = "A staged lyric-video engine driven by Claude Code."
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
-dependencies = ["httpx", "numpy", "pillow", "pydantic>=2", "scipy"]
+dependencies = ["numpy", "pillow"]
 
 [project.optional-dependencies]
-audio = ["demucs", "librosa", "torch", "torchaudio"]
-gemini = ["google-genai"]
-dev = ["pytest"]
+audio = ["demucs", "librosa", "numba", "scipy", "soundfile", "torch", "torchaudio"]
 
-[project.scripts]
-mve-v2 = "mve_v2.pipeline:main"
+# The engine is a folder of scripts run from the repository; installing only brings in the dependencies.
+[tool.setuptools]
+packages = []
 
-[tool.setuptools.packages.find]
-include = ["mve_v2*"]
-
-[tool.setuptools.package-data]
-"mve_v2.renderer" = ["shaders/*", "templates/*"]
-
-[tool.pytest.ini_options]
-testpaths = ["mve_v2/tests"]
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"

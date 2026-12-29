@@ -1,0 +1,15 @@
+{
+ "name": "pop-up-fold",
+ "type": "move",
+ "look": "blender",
+ "what": "Pop-up book moves for any object: fold up from the floor with a card-like overshoot, open like a door, drop in on threads, grow out of the floor",
+ "use": "Origin on the hinge; every frame fold(o,snap(t,start)) and to close multiply by 1-away(t,a,b); door, hang and rise work the same; kick(t,beat) for a small jump on the beat",
+ "limits": "Whole stiff cards only, no crease in the middle. A tall card folding back may go through what stands behind it. It sets hide_render of all children",
+ "proof": "Run alone it prints the snap: .98 after .1 s, 1.11 at .2 s, still by .5 s. Still: one fold at four moments, a door, a hanging card, a rising block",
+ "origin": "",
+ "files": [
+  "popup.py"
+ ],
+ "used": [],
+ "date": "2026-12-29"
+}
